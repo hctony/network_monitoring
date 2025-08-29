@@ -1,0 +1,10 @@
+
+version: "3.8"
+services:
+  network-guardian:
+    build: .
+    container_name: network-guardian
+    restart: unless-stopped
+    network_mode: "host"
+    volumes:
+      - ./:/app
